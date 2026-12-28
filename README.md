@@ -2,7 +2,7 @@
 
 Simulador interativo de diagnóstico de rede para praticar o raciocínio de suporte técnico de um jeito visual e direto.
 
-**Teste o simulador:** https://isabellyyvitoria.github.io/internet-caiu-e-agora/
+**Teste o simulador:** https://isabellyyvitoria.github.io/ping/
 
 ## Como funciona
 
@@ -17,7 +17,7 @@ Os caminhos principais são:
 
 ## O que o projeto mostra
 
-- Pensamento por camadas: energia, roteador, rede local, IP, DHCP, DNS e provedor.
+- Pensamento por camadas: energia, roteador, rede local, IP, DHCP, DNS e provedor
 - Uso prático de comandos como `ping`, `ipconfig`, `nslookup` e `tracert`.
 - Diferença entre problema local, problema de um aparelho e problema externo.
 - Mapa da conexão marcando a camada provável conforme as respostas.
